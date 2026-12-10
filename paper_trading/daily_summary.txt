@@ -1,16 +1,16 @@
-SPY__buyhold: 39 dias (2026-10-14 a 2026-12-08), retorno acumulado -1.66%, equity 98,340.76, posicao atual 1.0000
-SPY__voltarget: 39 dias (2026-10-14 a 2026-12-08), retorno acumulado -2.11%, equity 97,886.33, posicao atual 0.3581
-SPY__trendvol: 39 dias (2026-10-14 a 2026-12-08), retorno acumulado -2.11%, equity 97,886.33, posicao atual 0.3581
-SPY: 66 dias (2026-08-31 a 2026-12-08), retorno acumulado -1.69%, equity 98,313.46, posicao atual 0.0000
-AAPL__buyhold: 39 dias (2026-10-14 a 2026-12-08), retorno acumulado +1.68%, equity 101,681.78, posicao atual 1.0000
-AAPL__voltarget: 39 dias (2026-10-14 a 2026-12-08), retorno acumulado +1.21%, equity 101,208.06, posicao atual 0.5270
-AAPL__trendvol: 39 dias (2026-10-14 a 2026-12-08), retorno acumulado +1.21%, equity 101,208.06, posicao atual 0.5270
-AAPL: 66 dias (2026-08-31 a 2026-12-08), retorno acumulado +1.43%, equity 101,431.47, posicao atual 0.1698
-PETR4.SA__buyhold: 34 dias (2026-10-14 a 2026-12-07), retorno acumulado -26.28%, equity 73,723.51, posicao atual 1.0000
-PETR4.SA__voltarget: 34 dias (2026-10-14 a 2026-12-07), retorno acumulado -5.90%, equity 94,103.12, posicao atual 0.3303
-PETR4.SA__trendvol: 34 dias (2026-10-14 a 2026-12-07), retorno acumulado -5.90%, equity 94,103.12, posicao atual 0.3303
-PETR4.SA: 60 dias (2026-08-31 a 2026-12-07), retorno acumulado -1.00%, equity 98,997.53, posicao atual 0.1465 -- AVISOS: 1 disparo(s) de stop-loss
-VALE3.SA__buyhold: 34 dias (2026-10-14 a 2026-12-07), retorno acumulado -11.34%, equity 88,660.38, posicao atual 1.0000
-VALE3.SA__voltarget: 34 dias (2026-10-14 a 2026-12-07), retorno acumulado -4.64%, equity 95,364.72, posicao atual 0.2784
-VALE3.SA__trendvol: 34 dias (2026-10-14 a 2026-12-07), retorno acumulado -4.67%, equity 95,332.52, posicao atual 0.0000
-VALE3.SA: 60 dias (2026-08-31 a 2026-12-07), retorno acumulado -2.55%, equity 97,454.12, posicao atual 0.0748 -- AVISOS: 3 disparo(s) de stop-loss
+SPY__buyhold: 40 dias (2026-10-14 a 2026-12-09), retorno acumulado -1.61%, equity 98,393.71, posicao atual 1.0000
+SPY__voltarget: 40 dias (2026-10-14 a 2026-12-09), retorno acumulado -2.09%, equity 97,905.28, posicao atual 0.3773
+SPY__trendvol: 40 dias (2026-10-14 a 2026-12-09), retorno acumulado -2.09%, equity 97,905.28, posicao atual 0.3773
+SPY: 67 dias (2026-08-31 a 2026-12-09), retorno acumulado -1.69%, equity 98,313.46, posicao atual 0.0000
+AAPL__buyhold: 40 dias (2026-10-14 a 2026-12-09), retorno acumulado +1.17%, equity 101,170.57, posicao atual 1.0000
+AAPL__voltarget: 40 dias (2026-10-14 a 2026-12-09), retorno acumulado +0.92%, equity 100,915.62, posicao atual 0.5704
+AAPL__trendvol: 40 dias (2026-10-14 a 2026-12-09), retorno acumulado +0.92%, equity 100,915.62, posicao atual 0.5704
+AAPL: 67 dias (2026-08-31 a 2026-12-09), retorno acumulado +1.35%, equity 101,345.07, posicao atual 0.1694
+PETR4.SA__buyhold: 35 dias (2026-10-14 a 2026-12-09), retorno acumulado -25.90%, equity 74,102.05, posicao atual 1.0000
+PETR4.SA__voltarget: 35 dias (2026-10-14 a 2026-12-09), retorno acumulado -5.74%, equity 94,261.75, posicao atual 0.3286
+PETR4.SA__trendvol: 35 dias (2026-10-14 a 2026-12-09), retorno acumulado -5.74%, equity 94,261.75, posicao atual 0.3286
+PETR4.SA: 61 dias (2026-08-31 a 2026-12-09), retorno acumulado -0.93%, equity 99,072.23, posicao atual 0.1471 -- AVISOS: 1 disparo(s) de stop-loss
+VALE3.SA__buyhold: 35 dias (2026-10-14 a 2026-12-09), retorno acumulado -11.46%, equity 88,538.73, posicao atual 1.0000
+VALE3.SA__voltarget: 35 dias (2026-10-14 a 2026-12-09), retorno acumulado -4.67%, equity 95,326.18, posicao atual 0.2878
+VALE3.SA__trendvol: 35 dias (2026-10-14 a 2026-12-09), retorno acumulado -4.67%, equity 95,332.52, posicao atual 0.0000
+VALE3.SA: 61 dias (2026-08-31 a 2026-12-09), retorno acumulado -2.56%, equity 97,444.04, posicao atual 0.0752 -- AVISOS: 3 disparo(s) de stop-loss
