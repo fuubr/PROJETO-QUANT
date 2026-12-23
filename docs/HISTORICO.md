@@ -1004,3 +1004,21 @@ comparar.
 - Teste 1 (2012-2023): H5 +16,7% a.a. contra +15,8%; diferenca +1,5% a.a., p=0,73
   (limite 0,01). Sharpe 0,40 contra 0,39. **Nao passou -> descartada.** Controle
   sintetico: 0 de 50.
+
+## Fechamento atrasado gravado como retorno 0% (corrigido em 2026-12-23)
+
+- **Defeito**: quando o Yahoo ainda nao tinha o fechamento do dia, `_handle_missing_data`
+  repetia o da vespera (ffill). A barra entrava na serie canonica com retorno 0% e, como a
+  serie so encadeia o dia seguinte, o movimento real era perdido para sempre.
+- **Alcance** apos 2026-09-30, com diferenca acima de 0,5 p.p.: SPY 15 e AAPL 18 de 58
+  pregoes; PETR4 e VALE3 2 de 56. A volatilidade artificialmente baixa levou o vol-target do
+  SPY a 100% de exposicao em 23 de 49 dias. Os logs de SPY/AAPL desse periodo NAO valem
+  como evidencia para H1-H3 enquanto nao forem reprocessados.
+- **Por que passou**: a consistencia backtest-vs-real reproduz a MESMA serie canonica; ela
+  detecta erro de motor, nao de preco.
+- **Correcao**: fechamento ausente no fim e descartado; barras pendentes sao processadas uma
+  a uma na execucao seguinte; `divergent_days` compara a serie com um download independente
+  e avisa no resumo diario.
+- **Drift**: vantagem constante e positiva deixa de ter IC de largura zero (caso VALE3). A
+  desvantagem constante mantem o IC, para o alarme DEGRADADO continuar funcionando.
+- Regras, parametros e criterios pre-registrados nao mudaram.

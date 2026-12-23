@@ -69,6 +69,8 @@ def update_canonical(ticker: str, fresh: pd.Series, log: pd.DataFrame | None = N
         # the first run would silently skip a trading day.
 
     last = canonical.index[-1]
+    if fresh.index[-1] < last:
+        return canonical  # feed is behind what we already stored: nothing new
     if last not in fresh.index:
         raise ValueError(
             f"{ticker}: last canonical date {last.date()} is missing from the fresh download; "
@@ -86,3 +88,27 @@ def update_canonical(ticker: str, fresh: pd.Series, log: pd.DataFrame | None = N
     canonical = pd.concat([canonical, pd.Series(rows)]).sort_index().rename_axis("date").rename("close")
     _save(ticker, canonical)
     return canonical
+
+
+def pending_histories(close: pd.Series, log: pd.DataFrame | None) -> list[pd.Series]:
+    """History up to each bar not yet in the log, oldest first, so a late or
+    skipped bar is processed as its own day (each slice sees only its past).
+    With no log, or nothing new, just the full history.
+    """
+
+    if log is None or len(log) == 0:
+        return [close]
+    return [close.loc[:d] for d in close.index[close.index > log.index[-1]]] or [close]
+
+
+def divergent_days(
+    canonical: pd.Series, fresh: pd.Series, since: pd.Timestamp, tolerance: float = 0.005
+) -> pd.DatetimeIndex:
+    """Days whose canonical return disagrees with an independent fresh download.
+    The backtest consistency check replays the canonical series itself, so it
+    cannot see a wrong price; this can.
+    """
+
+    both = pd.concat([canonical, fresh], axis=1, keys=["c", "f"]).dropna().pct_change()
+    gap = (both["c"] - both["f"]).abs()
+    return gap.index[(gap > tolerance) & (gap.index >= since)]

@@ -16,13 +16,15 @@ from pathlib import Path
 import pandas as pd
 
 from config import (
+    BACKTEST_START_DATE,
     PAPER_TRADING_BUGGY_THROUGH,
     PAPER_TRADING_TICKERS,
     STALENESS_WARNING_DAYS,
     STOP_LOSS_PCT,
     VAR_CONFIDENCE_LEVEL,
 )
-from paper_trading.prices import load_canonical
+from data.real import load_all
+from paper_trading.prices import divergent_days, load_canonical
 from paper_trading.consistency_check import check_consistency
 from paper_trading.dashboard import generate_dashboard
 from paper_trading.model_store import list_versions
@@ -42,6 +44,11 @@ def main() -> None:
     logs = {}
     consistency_results = {}
 
+    try:
+        fresh = load_all(PAPER_TRADING_TICKERS, BACKTEST_START_DATE, None)  # same-day cache from the daily run
+    except ValueError as exc:  # feed down: still report, but say the check did not run
+        fresh = {}
+        summary_lines.append(f"*** Precos NAO conferidos com o Yahoo: {exc} ***")
     for ticker in PAPER_TRADING_TICKERS:
         # H2/H3 rules and the buy-and-hold reference. First, so nothing about
         # the model's own state (missing log, versions or prices) can skip them.
@@ -74,6 +81,13 @@ def main() -> None:
         canonical = load_canonical(ticker)
         if canonical is None:
             continue
+
+        since = pd.Timestamp(PAPER_TRADING_BUGGY_THROUGH) + pd.Timedelta(days=1)
+        bad = divergent_days(canonical, fresh[ticker]["close"], since) if ticker in fresh else []
+        if len(bad):
+            line = f"*** {ticker}: {len(bad)} dia(s) com retorno diferente do Yahoo (ultimo: {bad[-1].date()}) ***"
+            print(line)
+            summary_lines.append(line)
 
         fee_bps, slippage_bps = _asset_costs(ticker)
         circuit_breaker_pct, asset_circuit_breaker_pct = _circuit_breaker_thresholds(ticker)
