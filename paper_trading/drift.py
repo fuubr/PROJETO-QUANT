@@ -81,6 +81,11 @@ def block_bootstrap_mean_ci(
         # Fewer than two independent blocks: resampling would collapse to a
         # single point and look falsely precise. Say "unavailable" instead.
         return float(values.mean()), float("nan"), float("nan")
+    if np.ptp(values) < 1e-12 and values.mean() > 0:
+        # Constant advantage (constant probability, one-sided outcomes): a
+        # zero-width CI above zero would be false precision IN FAVOR of the
+        # model. A constant disadvantage keeps its CI, so DEGRADADO still fires.
+        return float(values.mean()), float("nan"), float("nan")
     block = block_length
     n_blocks = int(np.ceil(n / block))
     rng = np.random.default_rng(seed)

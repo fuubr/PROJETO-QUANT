@@ -127,6 +127,15 @@ def _handle_missing_data(frame: pd.DataFrame, ticker: str) -> pd.DataFrame:
     consumer of this data.
     """
 
+    # A missing close on the LAST rows means "not published yet", not a holiday:
+    # filling it records a fake 0% day whose real move is then lost for good
+    # (happened Oct-Dec 2026). Drop it; the next run picks the bar up.
+    frame = frame.sort_index()
+    last_valid = frame["close"].last_valid_index()
+    if last_valid is not None and last_valid != frame.index[-1]:
+        logger.warning("dropped_unpublished_trailing_close", extra={"ticker": ticker})
+        frame = frame.loc[:last_valid]
+
     missing_count = int(frame.isna().sum().sum())
     if missing_count == 0:
         return frame
