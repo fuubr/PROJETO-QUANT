@@ -2,15 +2,19 @@ SPY__buyhold: 49 dias (2026-10-14 a 2026-12-22), retorno acumulado -3.69%, equit
 SPY__voltarget: 49 dias (2026-10-14 a 2026-12-22), retorno acumulado -2.87%, equity 97,128.33, posicao atual 0.4306
 SPY__trendvol: 49 dias (2026-10-14 a 2026-12-22), retorno acumulado -2.87%, equity 97,128.33, posicao atual 0.4306
 SPY: 76 dias (2026-08-31 a 2026-12-22), retorno acumulado -1.44%, equity 98,558.30, posicao atual 0.2506
+*** SPY: 15 dia(s) com retorno diferente do Yahoo (ultimo: 2026-12-17) ***
 AAPL__buyhold: 49 dias (2026-10-14 a 2026-12-22), retorno acumulado -0.60%, equity 99,401.21, posicao atual 1.0000
 AAPL__voltarget: 49 dias (2026-10-14 a 2026-12-22), retorno acumulado -0.27%, equity 99,726.27, posicao atual 0.4603
 AAPL__trendvol: 49 dias (2026-10-14 a 2026-12-22), retorno acumulado -0.27%, equity 99,726.27, posicao atual 0.4603
 AAPL: 76 dias (2026-08-31 a 2026-12-22), retorno acumulado +1.01%, equity 101,009.99, posicao atual 0.1701
-PETR4.SA__buyhold: 44 dias (2026-10-14 a 2026-12-22), retorno acumulado -24.42%, equity 75,576.89, posicao atual 1.0000
-PETR4.SA__voltarget: 44 dias (2026-10-14 a 2026-12-22), retorno acumulado -5.11%, equity 94,886.99, posicao atual 0.3408
-PETR4.SA__trendvol: 44 dias (2026-10-14 a 2026-12-22), retorno acumulado -5.11%, equity 94,886.99, posicao atual 0.3408
-PETR4.SA: 70 dias (2026-08-31 a 2026-12-22), retorno acumulado -0.59%, equity 99,408.05, posicao atual 0.1530 -- AVISOS: 1 disparo(s) de stop-loss
-VALE3.SA__buyhold: 44 dias (2026-10-14 a 2026-12-22), retorno acumulado -16.46%, equity 83,536.29, posicao atual 1.0000
-VALE3.SA__voltarget: 44 dias (2026-10-14 a 2026-12-22), retorno acumulado -6.33%, equity 93,667.98, posicao atual 0.3082
-VALE3.SA__trendvol: 44 dias (2026-10-14 a 2026-12-22), retorno acumulado -4.67%, equity 95,332.52, posicao atual 0.0000
-VALE3.SA: 70 dias (2026-08-31 a 2026-12-22), retorno acumulado -2.97%, equity 97,025.41, posicao atual 0.0773 -- AVISOS: 3 disparo(s) de stop-loss
+*** AAPL: 18 dia(s) com retorno diferente do Yahoo (ultimo: 2026-12-17) ***
+PETR4.SA__buyhold: 45 dias (2026-10-14 a 2026-12-23), retorno acumulado -23.98%, equity 76,021.46, posicao atual 1.0000
+PETR4.SA__voltarget: 45 dias (2026-10-14 a 2026-12-23), retorno acumulado -4.92%, equity 95,082.54, posicao atual 0.3523
+PETR4.SA__trendvol: 45 dias (2026-10-14 a 2026-12-23), retorno acumulado -4.92%, equity 95,082.54, posicao atual 0.3523
+PETR4.SA: 71 dias (2026-08-31 a 2026-12-23), retorno acumulado -0.50%, equity 99,496.83, posicao atual 0.1520 -- AVISOS: 1 disparo(s) de stop-loss
+*** PETR4.SA: 2 dia(s) com retorno diferente do Yahoo (ultimo: 2026-12-04) ***
+VALE3.SA__buyhold: 45 dias (2026-10-14 a 2026-12-23), retorno acumulado -16.22%, equity 83,779.57, posicao atual 1.0000
+VALE3.SA__voltarget: 45 dias (2026-10-14 a 2026-12-23), retorno acumulado -6.23%, equity 93,765.49, posicao atual 0.3832
+VALE3.SA__trendvol: 45 dias (2026-10-14 a 2026-12-23), retorno acumulado -4.67%, equity 95,332.52, posicao atual 0.0000
+VALE3.SA: 71 dias (2026-08-31 a 2026-12-23), retorno acumulado -2.95%, equity 97,046.99, posicao atual 0.0766 -- AVISOS: 3 disparo(s) de stop-loss
+*** VALE3.SA: 2 dia(s) com retorno diferente do Yahoo (ultimo: 2026-12-04) ***
