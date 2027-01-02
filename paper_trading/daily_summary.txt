@@ -1,12 +1,12 @@
-SPY__buyhold: 54 dias (2026-10-14 a 2026-12-30), retorno acumulado -3.57%, equity 96,429.68, posicao atual 1.0000
-SPY__voltarget: 54 dias (2026-10-14 a 2026-12-30), retorno acumulado -2.85%, equity 97,149.67, posicao atual 0.6706
-SPY__trendvol: 54 dias (2026-10-14 a 2026-12-30), retorno acumulado -2.85%, equity 97,149.67, posicao atual 0.6706
-SPY: 81 dias (2026-08-31 a 2026-12-30), retorno acumulado -1.50%, equity 98,499.02, posicao atual 0.3488
+SPY__buyhold: 55 dias (2026-10-14 a 2026-12-31), retorno acumulado -4.39%, equity 95,610.25, posicao atual 1.0000
+SPY__voltarget: 55 dias (2026-10-14 a 2026-12-31), retorno acumulado -3.41%, equity 96,588.79, posicao atual 0.6789
+SPY__trendvol: 55 dias (2026-10-14 a 2026-12-31), retorno acumulado -3.41%, equity 96,588.79, posicao atual 0.6789
+SPY: 82 dias (2026-08-31 a 2026-12-31), retorno acumulado -1.72%, equity 98,284.37, posicao atual 0.2507
 *** SPY: 15 dia(s) com retorno diferente do Yahoo (ultimo: 2026-12-17) ***
-AAPL__buyhold: 54 dias (2026-10-14 a 2026-12-30), retorno acumulado -1.05%, equity 98,947.19, posicao atual 1.0000
-AAPL__voltarget: 54 dias (2026-10-14 a 2026-12-30), retorno acumulado -0.51%, equity 99,485.63, posicao atual 0.5128
-AAPL__trendvol: 54 dias (2026-10-14 a 2026-12-30), retorno acumulado -0.51%, equity 99,485.63, posicao atual 0.5128
-AAPL: 81 dias (2026-08-31 a 2026-12-30), retorno acumulado +0.93%, equity 100,927.98, posicao atual 0.1750
+AAPL__buyhold: 55 dias (2026-10-14 a 2026-12-31), retorno acumulado -1.82%, equity 98,175.93, posicao atual 1.0000
+AAPL__voltarget: 55 dias (2026-10-14 a 2026-12-31), retorno acumulado -0.91%, equity 99,090.07, posicao atual 0.5099
+AAPL__trendvol: 55 dias (2026-10-14 a 2026-12-31), retorno acumulado -0.91%, equity 99,090.07, posicao atual 0.5099
+AAPL: 82 dias (2026-08-31 a 2026-12-31), retorno acumulado +0.79%, equity 100,790.54, posicao atual 0.1747
 *** AAPL: 18 dia(s) com retorno diferente do Yahoo (ultimo: 2026-12-17) ***
 PETR4.SA__buyhold: 48 dias (2026-10-14 a 2026-12-30), retorno acumulado -22.57%, equity 77,429.26, posicao atual 1.0000
 PETR4.SA__voltarget: 48 dias (2026-10-14 a 2026-12-30), retorno acumulado -4.26%, equity 95,737.28, posicao atual 0.4184
